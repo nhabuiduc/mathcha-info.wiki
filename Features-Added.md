@@ -10,3 +10,7 @@
 - Fixed: Select all inside caption
 - Added: Diagram/Drawing:  Able to input Start/End Angle for Arc/Pie shape
 - Fixed: Able to select multiple images with Shift in \image-manager
+
+### July 2021
+- Added: Support more Spellcheck languages
+   - Able to specify add your own dictionary (in Hunspell format)
